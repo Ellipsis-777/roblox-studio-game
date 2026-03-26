@@ -1,0 +1,11 @@
+# Project place file
+/ROBLOX STUDIO GAME.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+sourcemap.json
+
+# Claude Code local settings
+.claude/
